@@ -4,8 +4,7 @@
   "private": true,
   "description": "Vanilla JS Tetris clone with canvas rendering and Node unit tests",
   "scripts": {
-    "test": "node test.js",
-    "preinstall": "node dist/setup.js"
+    "test": "node test.js"
   },
   "engines": {
     "node": ">=18"
